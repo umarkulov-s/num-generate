@@ -51,21 +51,17 @@
 //    }
 // }
 // calc(a,b);
-function def(a, b) {
-    if (a > b) {
-        return a;
+
+function def(son) {
+    if (son % 2 === 0) {
+        return "juft";
     } else {
-        return b;
+        return "toq";
     }
 }
 
-var input = prompt("2 ta son kiriting");
+var input = +prompt("Son kiriting:");
 
-var sonlar = input.split(" ");
-
-var a = Number(sonlar[0]);
-var b = Number(sonlar[1]);
-
-var natija = def(a, b);
+var natija = def(input);
 
 console.log(natija);
